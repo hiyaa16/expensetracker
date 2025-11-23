@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#A259FF</color>
+    <color name="purple_700">#6D34A6</color>
+    <color name="primary_purple_dark">#18122B</color>
+    <color name="primary_gradient_start">#A259FF</color>
+    <color name="primary_gradient_end">#30108E</color>
+    <color name="card_bg">#24184B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#CCCCCC</color>
+    <color name="text_subtle">#917FDD</color>
+    <color name="divider">#38295B</color>
+    <color name="icon_inactive">#72699C</color>
+    <color name="success_green">#2CFBC1</color>
+    <color name="warning_orange">#FFC764</color>
+    <color name="error_red">#FF267A</color>
+    <color name="black60">#99000000</color>
+    <color name="list_bg">#19123A</color>
+</resources>

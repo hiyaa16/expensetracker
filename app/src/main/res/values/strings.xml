@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name (Placeholder) -->
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Content Descriptions (Fixes the current error) -->
+    <string name="expense_category_icon_desc">Icon representing the expense category</string>
+
+    <!-- UI Prefixes and Text -->
+    <string name="savings_tip_prefix">Tip: </string>
+    <string name="default_item_name">Monthly Subscription</string>
+    <string name="default_category_name">Shopping</string>
+    <string name="login_button_text">Log In</string>
+    <string name="signup_button_text">Sign Up</string>
+
+    <!-- Expense Categories (For Spinner in AddExpenseActivity) -->
+    <string-array name="expense_categories">
+        <item>Trip</item>
+        <item>Academic Fees</item>
+        <item>Shopping</item>
+        <item>Daily Expenses</item>
+        <item>Investments</item>
+        <item>Other</item>
+    </string-array>
+</resources>
